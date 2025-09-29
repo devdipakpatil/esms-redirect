@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "http://150.242.18.30:48097/",
+      "permanent": true
+    }
+  ]
+}
